@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359066751015",
+    "project_id": "mazo-9a00c",
+    "storage_bucket": "mazo-9a00c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359066751015:android:8df1f482230902acafbe02",
+        "android_client_info": {
+          "package_name": "com.example.elagooz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-YHgdMnQg51ENeWhDFRhQtxYvlIuMe7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
